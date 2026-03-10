@@ -1,0 +1,34 @@
+================================================================================
+RECOMMENDATION SYSTEM REPORT
+================================================================================
+
+DATASET INFORMATION:
+--------------------------------------------------------------------------------
+Total ratings: 4405
+Number of users: 200
+Number of movies: 100
+Rating range: 1 - 5
+Average rating: 3.07
+
+IMPLEMENTED METHODS:
+--------------------------------------------------------------------------------
+1. User-based Collaborative Filtering
+2. Item-based Collaborative Filtering
+3. Matrix Factorization (SVD)
+
+MODEL EVALUATION RESULTS:
+--------------------------------------------------------------------------------
+
+SVD:
+  RMSE: 2.4962
+  MAE: 2.0707
+
+USER-BASED CF:
+  RMSE: 1.7386
+  MAE: 1.4144
+
+ITEM-BASED CF:
+  RMSE: 1.7655
+  MAE: 1.4567
+
+Best Model: USER-BASED CF (RMSE: 1.7386)
